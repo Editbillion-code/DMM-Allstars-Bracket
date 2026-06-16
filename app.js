@@ -287,5 +287,37 @@ function render() {
     root.appendChild(finalStage);
 }
 
-getSaved();
-loadData();
+document.addEventListener("DOMContentLoaded", () => {
+
+    const resetBtn =
+        document.getElementById("reset-btn");
+
+    if (resetBtn) {
+
+        resetBtn.addEventListener("click", () => {
+
+            const confirmed = confirm(
+                "Reset all predictions?"
+            );
+
+            if (!confirmed) {
+                return;
+            }
+
+            localStorage.removeItem(
+                "dmm_predictions"
+            );
+
+            Object.keys(picks).forEach(key => {
+                delete picks[key];
+            });
+
+            render();
+        });
+
+    }
+
+    getSaved();
+    loadData();
+
+});
