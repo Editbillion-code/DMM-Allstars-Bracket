@@ -1,0 +1,41 @@
+{
+  "group_a": {
+    "name": "Group A",
+    "matches": [
+      {
+        "id": "a1",
+        "team1": "weasels",
+        "team2": "warriors",
+        "next_match": "a2"
+      },
+      {
+        "id": "a2",
+        "team1": "winner_a1",
+        "team2": "rebels",
+        "next_match": "final"
+      }
+    ]
+  },
+  "group_b": {
+    "name": "Group B",
+    "matches": [
+      {
+        "id": "b1",
+        "team1": "nuggets",
+        "team2": "rhinos",
+        "next_match": "b2"
+      },
+      {
+        "id": "b2",
+        "team1": "winner_b1",
+        "team2": "friends",
+        "next_match": "final"
+      }
+    ]
+  },
+  "final": {
+    "id": "final",
+    "team1": "winner_a2",
+    "team2": "winner_b2"
+  }
+}

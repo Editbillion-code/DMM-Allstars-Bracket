@@ -1,0 +1,62 @@
+{
+  "weasels": {
+    "name": "Westham Weasels",
+    "players": [
+      "WESTHAM",
+      "GREG",
+      "MIKA",
+      "ELIOP14",
+      "FAUX"
+    ]
+  },
+  "nuggets": {
+    "name": "Dino Nuggets",
+    "players": [
+      "DINO",
+      "BOATY",
+      "61M",
+      "SICK NERD",
+      "MMORPG"
+    ]
+  },
+  "rhinos": {
+    "name": "Rhys Rhinos",
+    "players": [
+      "RHYS",
+      "TORVESTA",
+      "MUTS",
+      "V THE VICTIM",
+      "C ENGINEER"
+    ]
+  },
+  "friends": {
+    "name": "Framed Friends",
+    "players": [
+      "FRAMED",
+      "LAKE",
+      "PIP",
+      "SYNQ",
+      "ALFIE"
+    ]
+  },
+  "warriors": {
+    "name": "Odablock Warriors",
+    "players": [
+      "ODABLOCK",
+      "DUBIEDOBIES",
+      "GNOMONKEY",
+      "RAIKESY",
+      "EVSCAPE"
+    ]
+  },
+  "rebels": {
+    "name": "Purpp Rebels",
+    "players": [
+      "PURPP",
+      "SKIDDLER",
+      "SKILL SPECS",
+      "COXIE",
+      "MR MAMMAL"
+    ]
+  }
+}
